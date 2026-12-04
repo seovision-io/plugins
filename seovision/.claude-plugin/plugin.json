@@ -1,7 +1,7 @@
 {
   "name": "seovision",
   "displayName": "SeoVision",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "SeoVision for Claude Code: your site's audits, AI-search visibility, articles and backlinks from SeoVision, plus three ready workflows (get started, SEO health check, weekly report).",
   "author": {
     "name": "SeoVision",
@@ -25,7 +25,6 @@
       "url": "https://app.seovision.io/api/directory/claude/mcp"
     }
   },
-  "icon": "./assets/logo.png",
   "documentationUrl": "https://seovision.io/mcp",
   "supportUrl": "https://seovision.io/contact",
   "privacyPolicyUrl": "https://seovision.io/privacy",

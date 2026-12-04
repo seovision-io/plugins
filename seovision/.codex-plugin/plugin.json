@@ -29,9 +29,7 @@
       "How visible is my brand in AI answers this month?",
       "Write my weekly SEO report."
     ],
-    "brandColor": "#E0440C",
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/logo.png"
+    "brandColor": "#E0440C"
   },
   "extensions": {
     "com.openai": {
