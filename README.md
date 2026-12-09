@@ -23,6 +23,10 @@ Then open `/plugins`, install SeoVision, and sign in to SeoVision in your browse
 
 Any MCP client can connect to `https://app.seovision.io/api/directory/mcp` and sign in with OAuth. Setup for each assistant: https://seovision.io/mcp.
 
+## Tool annotations
+
+Every tool on `https://app.seovision.io/api/directory/mcp`, with its `readOnlyHint`, `destructiveHint` and `openWorldHint` and the reason for each: [ANNOTATIONS.md](ANNOTATIONS.md).
+
 ## Support
 
 support@seovision.io

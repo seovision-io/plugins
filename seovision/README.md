@@ -26,8 +26,6 @@ The plugin declares one remote MCP server: `https://app.seovision.io/api/directo
 
 Publishing or updating an article on your live site, applying fixes to it, disconnecting it, deleting an article, a prompt or an author, and sending a message to the SeoVision team show a preview first and run only after you confirm in the chat.
 
-Every tool's `readOnlyHint`, `destructiveHint` and `openWorldHint`, with the reason for each, is listed in [ANNOTATIONS.md](ANNOTATIONS.md).
-
 ## Requirements
 
 An existing SeoVision account. Manage it at https://app.seovision.io.
